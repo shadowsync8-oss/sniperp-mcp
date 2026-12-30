@@ -3,6 +3,8 @@
 <p align="center">
   <a href="https://sniperp.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/open-light.svg"><img src="assets/badges/open-dark.svg" alt="Try it"></picture></a>
   &nbsp;&nbsp;
+  <a href="https://t.me/sniperpterminal"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/telegram-light.svg"><img src="assets/badges/telegram-dark.svg" alt="Telegram feed"></picture></a>
+  &nbsp;&nbsp;
   <a href="https://cursor.com/en/install-mcp?name=sniperp&config=eyJ1cmwiOiJodHRwczovL3NuaXBlcnAuY29tL21jcCJ9"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/cursor-light.svg"><img src="assets/badges/cursor-dark.svg" alt="Add to Cursor"></picture></a>
   &nbsp;&nbsp;
   <a href="https://vscode.dev/redirect/mcp/install?name=sniperp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsniperp.com%2Fmcp%22%7D"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/vscode-light.svg"><img src="assets/badges/vscode-dark.svg" alt="Add to VS Code"></picture></a>
@@ -132,4 +134,4 @@ The market list and the chart are free without an account. The order flow view, 
 
 This is the public page of SNIPERP, with the documentation of its MCP server. It is also the place for [bug reports and ideas](../../issues/new/choose). The terminal itself is not open source.
 
-[sniperp.com](https://sniperp.com/) · [Privacy](https://sniperp.com/privacy) · support@sniperp.com
+[sniperp.com](https://sniperp.com/) · [Telegram](https://t.me/sniperpterminal) · [Privacy](https://sniperp.com/privacy) · support@sniperp.com
