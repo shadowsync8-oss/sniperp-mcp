@@ -10,9 +10,13 @@
   <a href="https://vscode.dev/redirect/mcp/install?name=sniperp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsniperp.com%2Fmcp%22%7D"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/vscode-light.svg"><img src="assets/badges/vscode-dark.svg" alt="Add to VS Code"></picture></a>
 </p>
 
+<br>
+
 SNIPERP is a market data terminal for crypto perpetual futures, made for short-term trading on 1–5 minute charts. It reads Binance, Bybit, OKX, Bitget, Hyperliquid, MEXC and Gate live.
 
 You can connect the AI you already use. Ask it anything, in your own words, and the answer is drawn on your chart.
+
+<br>
 
 ![A question is typed to Claude beside the chart, SNIPERP draws how much rests in the order book up and down, and Claude answers with the size of the sample. Then an earlier moment is brought to the front, and the drawing is enlarged and turned](assets/demo.webp)
 
