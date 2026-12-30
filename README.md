@@ -12,7 +12,7 @@ https://sniperp.com/mcp
 
 ## Connect
 
-| | |
+| Your AI | How |
 |---|---|
 | **Claude** (web, desktop) | Customize → Connectors → Add custom connector, paste the address, sign in with Google |
 | **Claude Code** | `claude mcp add --transport http sniperp https://sniperp.com/mcp`, then `/mcp` to sign in |
