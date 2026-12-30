@@ -1,22 +1,16 @@
-<p align="center"><a href="https://sniperp.com/"><img src="assets/banner.png" alt="SNIPERP, market data terminal for 7 perp exchanges" width="100%"></a></p>
+<p align="center"><a href="https://sniperp.com/"><img src="assets/banner.png" alt="SNIPERP. A live scalping terminal for crypto perps. Seven exchanges on one screen. Free beta, no sign-up." width="100%"></a></p>
 
 <p align="center">
-  <img src="assets/badges/exchanges.svg" alt="7 exchanges">
-  <a href="docs/tools.md"><img src="assets/badges/tools.svg" alt="37 MCP tools"></a>
-  <img src="assets/badges/languages.svg" alt="11 languages">
-  <img src="assets/badges/orders.svg" alt="Places orders: never">
-  <img src="assets/badges/price.svg" alt="Free beta">
-</p>
-
-<p align="center">
-  <a href="https://sniperp.com/"><img src="assets/badges/open.svg" alt="Open the terminal"></a>
-  <a href="https://cursor.com/en/install-mcp?name=sniperp&config=eyJ1cmwiOiJodHRwczovL3NuaXBlcnAuY29tL21jcCJ9"><img src="assets/badges/cursor.svg" alt="Add to Cursor"></a>
-  <a href="https://vscode.dev/redirect/mcp/install?name=sniperp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsniperp.com%2Fmcp%22%7D"><img src="assets/badges/vscode.svg" alt="Add to VS Code"></a>
+  <a href="https://sniperp.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/open-light.svg"><img src="assets/badges/open-dark.svg" alt="Try it"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://cursor.com/en/install-mcp?name=sniperp&config=eyJ1cmwiOiJodHRwczovL3NuaXBlcnAuY29tL21jcCJ9"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/cursor-light.svg"><img src="assets/badges/cursor-dark.svg" alt="Add to Cursor"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://vscode.dev/redirect/mcp/install?name=sniperp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsniperp.com%2Fmcp%22%7D"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/vscode-light.svg"><img src="assets/badges/vscode-dark.svg" alt="Add to VS Code"></picture></a>
 </p>
 
 SNIPERP is a market data terminal for crypto perpetual futures, made for short-term trading on 1–5 minute charts. It reads Binance, Bybit, OKX, Bitget, Hyperliquid, MEXC and Gate live.
 
-You can connect the AI you already use. Ask in your own words, and the answer is drawn on your chart.
+You can connect the AI you already use. Ask it anything, in your own words, and the answer is drawn on your chart.
 
 ![A question is typed to Claude beside the chart, SNIPERP draws how much rests in the order book up and down, and Claude answers](assets/demo.webp)
 
@@ -58,16 +52,6 @@ Four hours of BTC, from the candles to the exchanges and on to bought or sold. E
 ![Threads from the BTC candles to seven exchanges and on to bought or sold](assets/whose.png)
 
 Takers bought 73.7 M$ more than they sold. Most of the buying was on Binance, while OKX was selling.
-
-## What you can ask
-
-- What happened inside the last three candles?
-- Does it mean anything when a new low is taken out and the candle closes back above it?
-- Which exchange is the cheapest for $20,000 of SOL, in and out?
-- Check this trade before I take it: long HYPE, $5,000, stop 1% below.
-- Every 15 minutes, tell me only about large liquidations and coins that just started moving.
-
-"This" and "here" work too: mark a candle with *Mark for AI*, then ask. More in [docs/examples.md](docs/examples.md).
 
 ## Connect your AI
 
@@ -122,7 +106,7 @@ See [docs/connect.md](docs/connect.md). Any client that speaks MCP over Streamab
 
 </details>
 
-Use the same Google account as on sniperp.com, so that the AI sees your chart. It can also read the market, compare costs, follow funding and liquidations, and set alerts: [all 37 tools](docs/tools.md).
+Use the same Google account as on sniperp.com, so that the AI sees your chart. It can also read the market, compare costs, follow funding and liquidations, and set alerts: [all 37 tools](docs/tools.md), [examples](docs/examples.md).
 
 ## The rest of the terminal
 
