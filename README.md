@@ -14,7 +14,7 @@ SNIPERP is a market data terminal for crypto perpetual futures, made for short-t
 
 You can connect the AI you already use. Ask it anything, in your own words, and the answer is drawn on your chart.
 
-![A question is typed to Claude beside the chart, SNIPERP draws how much rests in the order book up and down, and Claude answers](assets/demo.webp)
+![A question is typed to Claude beside the chart, SNIPERP draws how much rests in the order book up and down, and Claude answers with the size of the sample. Then an earlier moment is brought to the front, and the drawing is enlarged and turned](assets/demo.webp)
 
 <sub>Demo, shortened. The drawing and its figures are live data: HYPE on Binance, 30 December 2026.</sub>
 
@@ -34,8 +34,8 @@ Each one is made for the question asked, on your own chart, from data the candle
 <td width="50%" valign="top"><b>When is it busy?</b><br>Fourteen days, one ring each, against the usual volume of the day.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Where is the money now?</b><br>The market by the last hour's volume. Coins that move together lie side by side.</td>
-<td width="50%" valign="top"><b>How much stands in the way?</b><br>The order book of the last six hours, up and down from the price.</td>
+<td width="50%" valign="top"><b>Where is the money now?</b><br>The market by the volume of the last five minutes. Coins that move together lie side by side.</td>
+<td width="50%" valign="top"><b>How much stands in the way?</b><br>The order book of the last six hours, up and down from the price. You can turn it, go nearer, and bring any moment to the front.</td>
 </tr>
 </table>
 
