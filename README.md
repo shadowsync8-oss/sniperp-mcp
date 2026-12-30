@@ -1,66 +1,142 @@
-<p align="center"><img src="assets/banner.png" alt="SNIPERP MCP server" width="100%"></p>
+<p align="center"><a href="https://sniperp.com/"><img src="assets/banner.png" alt="SNIPERP, market data terminal for 7 perp exchanges" width="100%"></a></p>
 
-SNIPERP is a market data terminal for crypto perpetual futures, made for short-term trading on 1–5 minute charts. This is its MCP server: it connects your own AI (Claude, ChatGPT, Codex, Gemini or any MCP client) to the terminal.
+<p align="center">
+  <img src="assets/badges/exchanges.svg" alt="7 exchanges">
+  <a href="docs/tools.md"><img src="assets/badges/tools.svg" alt="37 MCP tools"></a>
+  <img src="assets/badges/languages.svg" alt="11 languages">
+  <img src="assets/badges/orders.svg" alt="Places orders: never">
+  <img src="assets/badges/price.svg" alt="Free beta">
+</p>
 
-The AI reads live data from Binance, Bybit, OKX, Bitget, Hyperliquid, MEXC and Gate, checks ideas against the past, and draws on your chart when you ask. It cannot place orders.
+<p align="center">
+  <a href="https://sniperp.com/"><img src="assets/badges/open.svg" alt="Open the terminal"></a>
+  <a href="https://cursor.com/en/install-mcp?name=sniperp&config=eyJ1cmwiOiJodHRwczovL3NuaXBlcnAuY29tL21jcCJ9"><img src="assets/badges/cursor.svg" alt="Add to Cursor"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=sniperp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsniperp.com%2Fmcp%22%7D"><img src="assets/badges/vscode.svg" alt="Add to VS Code"></a>
+</p>
+
+SNIPERP is a market data terminal for crypto perpetual futures, made for short-term trading on 1–5 minute charts. It reads Binance, Bybit, OKX, Bitget, Hyperliquid, MEXC and Gate live.
+
+You can connect the AI you already use. Ask in your own words, and the answer is drawn on your chart.
+
+![A question is typed to Claude beside the chart, SNIPERP draws how much rests in the order book up and down, and Claude answers](assets/demo.webp)
+
+<sub>Demo, shortened. The drawing and its figures are live data: HYPE on Binance, 30 December 2026.</sub>
+
+## The drawings
+
+Each one is made for the question asked, on your own chart, from data the candles do not show.
+
+![Six drawings: what is within reach, where volume changed hands, which coins move together, when the coin is busy, where the money is, and what rests in the order book](assets/drawings.png)
+
+| | |
+|---|---|
+| **What is within reach?** Walls, turns and gaps around the price. The rings are how far it gets within 15 minutes, an hour, four hours and a day. | **Where did it change hands?** The bright line holds half of everything that was traded. |
+| **Who moves with whom?** Each coin is joined to the one it follows most closely. | **When is it busy?** Fourteen days, one ring each, against the usual volume of the day. |
+| **Where is the money now?** The market by the last hour's volume. Coins that move together lie side by side. | **How much stands in the way?** The order book of the last six hours, up and down from the price. |
+
+### An idea, checked
+
+"A large sale comes and the price holds, so it should go up." Every such place is looked up on the busiest coins and set against any other moment.
+
+![Every large sale on the BTC chart, each with a thread to how many coins rose in the same five minutes](assets/idea.png)
+
+The price went up first in 605 of 1,203 cases. That is 50%, the same as after any moment, so the idea has no edge, and the drawing says so. What did set these places apart was the rest of the market: more of the other coins were rising at the same time.
+
+### Whose money it was
+
+Four hours of BTC, from the candles to the exchanges and on to bought or sold. Every thread is the same sum.
+
+![Threads from the BTC candles to seven exchanges and on to bought or sold](assets/whose.png)
+
+Takers bought 73.7 M$ more than they sold. The buying was on Binance, while OKX sold.
+
+## What you can ask
+
+- What happened inside the last three candles?
+- Does it mean anything when a new low is taken out and the candle closes back above it?
+- Which exchange is the cheapest for $20,000 of SOL, in and out?
+- Check this trade before I take it: long HYPE, $5,000, stop 1% below.
+- Every 15 minutes, tell me only about large liquidations and coins that just started moving.
+
+"This" and "here" work too: mark a candle with *Mark for AI*, then ask. More in [docs/examples.md](docs/examples.md).
+
+## Connect your AI
+
+SNIPERP has no AI of its own. Yours connects through MCP, under your own subscription:
 
 ```
 https://sniperp.com/mcp
 ```
 
-[Terminal](https://sniperp.com/) · [Connect](docs/connect.md) · [Tools](docs/tools.md) · [Examples](docs/examples.md)
+<details open>
+<summary><b>Claude</b></summary>
+<br>
 
-## Connect
+On the web and in the desktop app: Customize → Connectors → Add custom connector. Paste the address, then sign in with Google.
 
-| Your AI | How |
-|---|---|
-| **Claude** (web, desktop) | Customize → Connectors → Add custom connector, paste the address, sign in with Google |
-| **Claude Code** | `claude mcp add --transport http sniperp https://sniperp.com/mcp`, then `/mcp` to sign in |
-| **Codex** | `codex mcp add sniperp --url https://sniperp.com/mcp`, then `codex mcp login sniperp` |
-| **ChatGPT, Gemini, Cursor, VS Code, others** | [docs/connect.md](docs/connect.md) |
+</details>
 
-The connection is part of Pro beta, which opens with a Google sign-in. Use the same Google account as on sniperp.com, so that the AI sees your chart, watchlist and settings.
+<details>
+<summary><b>Claude Code</b></summary>
 
-## What it does
+```bash
+claude mcp add --transport http sniperp https://sniperp.com/mcp
+```
 
-**Checks an idea.** "A large sale comes and the price holds, so it should rise." It finds every such place on the 45 busiest coins and compares what followed with any other moment.
+Then type `/mcp` inside Claude Code to sign in.
 
-![Every large sale on the chart, with a thread to how many coins rose at the same time](assets/idea.png)
+</details>
 
-Here there were 1,543 such places in 10 days. The price went up first after 51% of them, and after 50% of all moments. So this one has no edge, and it says so. What set them apart was the rest of the market: when the price held, more of the other coins were rising in the same five minutes.
+<details>
+<summary><b>Codex</b></summary>
 
-**Draws what a candle chart does not show.** Each drawing is made on your own chart for the question you asked.
+```bash
+codex mcp add sniperp --url https://sniperp.com/mcp
+codex mcp login sniperp
+```
 
-![Six drawings on the chart: levels around the price, coins that move together, busy hours, where volume changed hands, and the order book over six hours](assets/drawings.png)
+</details>
 
-From the top left: the levels around the price, by how long it usually takes to reach them (two moments of the same chart), which coins move together, when in the day a coin is busy, where most of the volume changed hands, and how much stands in the way up and down.
+<details>
+<summary><b>ChatGPT</b></summary>
+<br>
 
-**Follows the money.** Which exchange the volume came from, and whether it was bought or sold. Every thread is the same sum.
+On the web: Plugins → + → Add custom MCP server. Paste the address, then Create as a plugin. Install the plugin and sign in with Google.
 
-![BTC volume of four hours, running from the candles to the exchanges and on to bought or sold](assets/whose.png)
+</details>
 
-It also opens candles to show the order book inside them, compares the cost of a trade across the exchanges, reads market structure on any timeframe, follows liquidations, funding and open interest, and sets alerts that fire with the page closed. The full list is in [docs/tools.md](docs/tools.md).
+<details>
+<summary><b>Gemini, Antigravity, Cursor, VS Code and others</b></summary>
+<br>
 
-## Things to ask
+See [docs/connect.md](docs/connect.md). Any client that speaks MCP over Streamable HTTP works, with OAuth or with a personal key.
 
-- What happened inside the last three candles?
-- Does it mean anything when a new low is taken out and the candle closes back above it?
-- Which PRIME markets are the cheapest to trade right now, relative to ATR?
-- Check this trade before I take it: long HYPE, $5,000, stop 1% below.
-- Every 15 minutes, tell me only about markets turning PRIME and big liquidations.
+</details>
 
-"This" and "here" work too: mark a candle on the chart with *Mark for AI*, then ask. More in [docs/examples.md](docs/examples.md).
+Use the same Google account as on sniperp.com, so that the AI sees your chart. It can also read the market, compare costs, follow funding and liquidations, and set alerts: [all 37 tools](docs/tools.md).
+
+## The rest of the terminal
+
+![The order flow view: order book ladder, footprint candles, volume profile and tape of one coin](assets/flow.png)
+
+The order flow view puts the order book, the footprint, the volume profile and the tape of one coin on one screen. Beside it there are:
+
+- every live perp market of the seven exchanges in one list, ranked by what a trade costs against how much the coin moves
+- the chart, with a library of 700 indicators, and a heatmap of the order book
+- replay of any past moment, with paper trades
+- alerts on price and flow, on the page or through Telegram, Discord or a webhook
+
+The market list and the chart are free without an account. The order flow view, replay and connecting an AI are part of Pro beta, which opens with a Google sign-in.
 
 ## Limits
 
 - It places no orders and has no access to your exchange accounts.
-- It has no AI of its own. Your assistant runs under your own subscription.
-- Drawing, and checking ideas, need a SNIPERP page open in a browser on your computer. The market data tools do not.
+- The drawings need a SNIPERP page open in a browser on your computer. The market data tools do not.
 - The past of the order book is SNIPERP's own recording. It goes back days to weeks, not years.
 - It describes data. It is not financial advice.
 
 ## About this repository
 
-It holds the documentation of the MCP server, and it is the place for bug reports and ideas: [open an issue](../../issues/new/choose). SNIPERP itself is not open source.
+This is the public page of SNIPERP, with the documentation of its MCP server. It is also the place for [bug reports and ideas](../../issues/new/choose). The terminal itself is not open source.
 
-[Privacy](https://sniperp.com/privacy) · support@sniperp.com
+[sniperp.com](https://sniperp.com/) · [Privacy](https://sniperp.com/privacy) · support@sniperp.com

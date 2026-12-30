@@ -74,7 +74,9 @@ Plugins → Installed → MCP Servers. In the IDE: … → MCP Servers → Manag
 
 ### Cursor and VS Code
 
-The AI panel on sniperp.com has one-click links for both.
+[Add to Cursor](https://cursor.com/en/install-mcp?name=sniperp&config=eyJ1cmwiOiJodHRwczovL3NuaXBlcnAuY29tL21jcCJ9) · [Add to VS Code](https://vscode.dev/redirect/mcp/install?name=sniperp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsniperp.com%2Fmcp%22%7D)
+
+The program then opens the sign-in with Google. The AI panel on sniperp.com has the same links with your personal key in them.
 
 ### Any other client, agent or bot
 
