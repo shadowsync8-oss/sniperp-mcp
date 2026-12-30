@@ -33,7 +33,7 @@ Here there were 1,543 such places in 10 days. The price went up first after 51% 
 
 ![Six drawings on the chart: levels around the price, coins that move together, busy hours, where volume changed hands, and the order book over six hours](assets/drawings.png)
 
-From the top left: the levels around the price, by how long it usually takes to reach them (two moments of the same chart), which coins move together, when in the day a coin is busy, where most of the volume changed hands, and how much stands in the way up and down. The labels here are in Hungarian. On an English page they are in English.
+From the top left: the levels around the price, by how long it usually takes to reach them (two moments of the same chart), which coins move together, when in the day a coin is busy, where most of the volume changed hands, and how much stands in the way up and down.
 
 **Follows the money.** Which exchange the volume came from, and whether it was bought or sold. Every thread is the same sum.
 
