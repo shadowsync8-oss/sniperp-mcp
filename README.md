@@ -29,15 +29,17 @@ The connection is part of Pro beta, which opens with a Google sign-in. Use the s
 
 Here there were 1,543 such places in 10 days. The price went up first after 51% of them, and after 50% of all moments. So this one has no edge, and it says so. What set them apart was the rest of the market: when the price held, more of the other coins were rising in the same five minutes.
 
-**Opens a candle.** What waited in the book at each price, how the price moved, and who bought and sold on the seven exchanges.
+**Draws what a candle chart does not show.** Each drawing is made on your own chart for the question you asked.
 
-![Three 5-minute BTC candles opened on the chart, with the order book inside them](assets/candles.png)
+![Six drawings on the chart: levels around the price, coins that move together, busy hours, where volume changed hands, and the order book over six hours](assets/drawings.png)
+
+From the top left: the levels around the price, by how long it usually takes to reach them (two moments of the same chart), which coins move together, when in the day a coin is busy, where most of the volume changed hands, and how much stands in the way up and down. The labels here are in Hungarian. On an English page they are in English.
 
 **Follows the money.** Which exchange the volume came from, and whether it was bought or sold. Every thread is the same sum.
 
 ![BTC volume of four hours, running from the candles to the exchanges and on to bought or sold](assets/whose.png)
 
-It also compares the cost of a trade across the exchanges, reads market structure on any timeframe, follows liquidations, funding and open interest, and sets alerts that fire with the page closed. The full list is in [docs/tools.md](docs/tools.md).
+It also opens candles to show the order book inside them, compares the cost of a trade across the exchanges, reads market structure on any timeframe, follows liquidations, funding and open interest, and sets alerts that fire with the page closed. The full list is in [docs/tools.md](docs/tools.md).
 
 ## Things to ask
 
