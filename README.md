@@ -18,28 +18,15 @@ You can connect the AI you already use. Ask it anything, in your own words, and 
 
 <sub>Demo, shortened. The drawing and its figures are live data: HYPE on Binance, 30 December 2026.</sub>
 
-## The drawings
+<br>
+
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/the-drawings-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/the-drawings-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/the-drawings-light.svg"><img src="assets/heads/the-drawings-dark.svg" alt="The drawings"></picture></h3>
 
 Each one is made for the question asked, on your own chart, from data the candles do not show.
 
-![Six drawings: what is within reach, where volume changed hands, which coins move together, when the coin is busy, where the money is, and what rests in the order book](assets/drawings.png)
+<picture><source media="(max-width: 700px)" srcset="assets/drawings-narrow.png"><img src="assets/drawings.png" alt="Six drawings. What is within reach? Walls, turns and gaps around the price. The rings are how far it gets within 15 minutes, an hour, four hours and a day. Where did it change hands? The bright line holds half of everything that was traded. Who moves with whom? Each coin is joined to the one it follows most closely. When is it busy? Fourteen days, one ring each, against the usual volume of the day. Where is the money now? The market by the volume of the last five minutes. Coins that move together lie side by side. How much stands in the way? The order book of the last six hours, up and down from the price. You can turn it, go nearer, and bring any moment to the front." width="100%"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top"><b>What is within reach?</b><br>Walls, turns and gaps around the price. The rings are how far it gets within 15 minutes, an hour, four hours and a day.</td>
-<td width="50%" valign="top"><b>Where did it change hands?</b><br>The bright line holds half of everything that was traded.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>Who moves with whom?</b><br>Each coin is joined to the one it follows most closely.</td>
-<td width="50%" valign="top"><b>When is it busy?</b><br>Fourteen days, one ring each, against the usual volume of the day.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><b>Where is the money now?</b><br>The market by the volume of the last five minutes. Coins that move together lie side by side.</td>
-<td width="50%" valign="top"><b>How much stands in the way?</b><br>The order book of the last six hours, up and down from the price. You can turn it, go nearer, and bring any moment to the front.</td>
-</tr>
-</table>
-
-### An idea, checked
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/an-idea-checked-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/an-idea-checked-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/an-idea-checked-light.svg"><img src="assets/heads/an-idea-checked-dark.svg" alt="An idea, checked"></picture></h3>
 
 "A large sale comes and the price holds, so it should go up." Every such place is looked up on the busiest coins and set against any other moment.
 
@@ -47,7 +34,7 @@ Each one is made for the question asked, on your own chart, from data the candle
 
 The price went up first in 605 of 1,203 cases. That is 50%, the same as after any moment, so the idea has no edge, and the drawing says so. What did set these places apart was the rest of the market: more of the other coins were rising at the same time.
 
-### Whose money it was
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/whose-money-it-was-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/whose-money-it-was-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/whose-money-it-was-light.svg"><img src="assets/heads/whose-money-it-was-dark.svg" alt="Whose money it was"></picture></h3>
 
 Four hours of BTC, from the candles to the exchanges and on to bought or sold. Every thread is the same sum.
 
@@ -55,7 +42,9 @@ Four hours of BTC, from the candles to the exchanges and on to bought or sold. E
 
 Takers bought 73.7 M$ more than they sold. Most of the buying was on Binance, while OKX was selling.
 
-## Connect your AI
+<br>
+
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/connect-your-ai-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/connect-your-ai-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/connect-your-ai-light.svg"><img src="assets/heads/connect-your-ai-dark.svg" alt="Connect your AI"></picture></h3>
 
 SNIPERP has no AI of its own. Yours connects through MCP, under your own subscription:
 
@@ -110,7 +99,9 @@ See [docs/connect.md](docs/connect.md). Any client that speaks MCP over Streamab
 
 Use the same Google account as on sniperp.com, so that the AI sees your chart. It can also read the market, compare costs, follow funding and liquidations, and set alerts: [all 37 tools](docs/tools.md), [examples](docs/examples.md).
 
-## The rest of the terminal
+<br>
+
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/the-rest-of-the-terminal-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/the-rest-of-the-terminal-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/the-rest-of-the-terminal-light.svg"><img src="assets/heads/the-rest-of-the-terminal-dark.svg" alt="The rest of the terminal"></picture></h3>
 
 ![The order flow view: order book ladder, footprint candles, volume profile and tape of one coin](assets/flow.png)
 
@@ -123,14 +114,18 @@ The order flow view puts the order book, the footprint, the volume profile and t
 
 The market list and the chart are free without an account. The order flow view, replay and connecting an AI are part of Pro beta, which opens with a Google sign-in.
 
-## Limits
+<br>
+
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/limits-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/limits-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/limits-light.svg"><img src="assets/heads/limits-dark.svg" alt="Limits"></picture></h3>
 
 - It places no orders and has no access to your exchange accounts.
 - The drawings need a SNIPERP page open in a browser on your computer. The market data tools do not.
 - The past of the order book is SNIPERP's own recording. It goes back days to weeks, not years.
 - It describes data. It is not financial advice.
 
-## About this repository
+<br>
+
+<h3><picture><source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="assets/heads/about-this-repository-light-small.svg"><source media="(max-width: 700px)" srcset="assets/heads/about-this-repository-dark-small.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heads/about-this-repository-light.svg"><img src="assets/heads/about-this-repository-dark.svg" alt="About this repository"></picture></h3>
 
 This is the public page of SNIPERP, with the documentation of its MCP server. It is also the place for [bug reports and ideas](../../issues/new/choose). The terminal itself is not open source.
 
