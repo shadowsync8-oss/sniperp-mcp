@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Account or privacy
+    url: https://sniperp.com/privacy
+    about: For anything about your account, write to support@sniperp.com instead of opening a public issue.

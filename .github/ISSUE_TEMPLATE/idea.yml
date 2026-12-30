@@ -1,0 +1,15 @@
+name: Idea
+description: Something the AI should be able to answer, read or draw
+labels: [enhancement]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to ask it?
+      description: The question itself is the most useful part.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you find that out today?

@@ -1,0 +1,30 @@
+name: Something does not work
+description: A tool, a connection or a drawing that went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out your personal key (`snp_...`), bot tokens and webhook addresses. This page is public.
+  - type: input
+    id: client
+    attributes:
+      label: Your AI
+      placeholder: Claude, ChatGPT, Codex, Cursor…
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you asked, and what happened
+    validations:
+      required: true
+  - type: input
+    id: market
+    attributes:
+      label: Coin, exchange, timeframe
+      placeholder: BTC, Binance, 5m
+  - type: input
+    id: when
+    attributes:
+      label: When, with your time zone
+      placeholder: 2026-12-30 14:10, UTC+1
