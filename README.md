@@ -1,4 +1,4 @@
-<p align="center"><a href="https://sniperp.com/"><img src="assets/banner.png" alt="SNIPERP. A live scalping terminal for crypto perps. Seven exchanges on one screen. Free beta, no sign-up." width="100%"></a></p>
+<p align="center"><a href="https://sniperp.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png"><img src="assets/banner.webp" alt="SNIPERP. A live scalping terminal for crypto perps. Seven exchanges on one screen. Free beta, no sign-up." width="100%"></picture></a></p>
 
 <p align="center">
   <a href="https://sniperp.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/badges/open-light.svg"><img src="assets/badges/open-dark.svg" alt="Try it"></picture></a>
