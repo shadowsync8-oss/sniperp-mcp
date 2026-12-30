@@ -28,11 +28,20 @@ Each one is made for the question asked, on your own chart, from data the candle
 
 ![Six drawings: what is within reach, where volume changed hands, which coins move together, when the coin is busy, where the money is, and what rests in the order book](assets/drawings.png)
 
-| | |
-|---|---|
-| **What is within reach?** Walls, turns and gaps around the price. The rings are how far it gets within 15 minutes, an hour, four hours and a day. | **Where did it change hands?** The bright line holds half of everything that was traded. |
-| **Who moves with whom?** Each coin is joined to the one it follows most closely. | **When is it busy?** Fourteen days, one ring each, against the usual volume of the day. |
-| **Where is the money now?** The market by the last hour's volume. Coins that move together lie side by side. | **How much stands in the way?** The order book of the last six hours, up and down from the price. |
+<table>
+<tr>
+<td width="50%" valign="top"><b>What is within reach?</b><br>Walls, turns and gaps around the price. The rings are how far it gets within 15 minutes, an hour, four hours and a day.</td>
+<td width="50%" valign="top"><b>Where did it change hands?</b><br>The bright line holds half of everything that was traded.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Who moves with whom?</b><br>Each coin is joined to the one it follows most closely.</td>
+<td width="50%" valign="top"><b>When is it busy?</b><br>Fourteen days, one ring each, against the usual volume of the day.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Where is the money now?</b><br>The market by the last hour's volume. Coins that move together lie side by side.</td>
+<td width="50%" valign="top"><b>How much stands in the way?</b><br>The order book of the last six hours, up and down from the price.</td>
+</tr>
+</table>
 
 ### An idea, checked
 
@@ -48,7 +57,7 @@ Four hours of BTC, from the candles to the exchanges and on to bought or sold. E
 
 ![Threads from the BTC candles to seven exchanges and on to bought or sold](assets/whose.png)
 
-Takers bought 73.7 M$ more than they sold. The buying was on Binance, while OKX sold.
+Takers bought 73.7 M$ more than they sold. Most of the buying was on Binance, while OKX was selling.
 
 ## What you can ask
 
