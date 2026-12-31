@@ -101,7 +101,7 @@ See [docs/connect.md](docs/connect.md). Any client that speaks MCP over Streamab
 
 </details>
 
-Use the same Google account as on sniperp.com, so that the AI sees your chart. It can also read the market, compare costs, follow funding and liquidations, and set alerts: [all 37 tools](docs/tools.md), [examples](docs/examples.md).
+Use the same Google account as on sniperp.com, so that the AI sees your chart. It can also read the market, compare costs, follow funding and liquidations, and set alerts: [all 40 tools](docs/tools.md), [examples](docs/examples.md).
 
 <br>
 
