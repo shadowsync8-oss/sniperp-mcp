@@ -1,6 +1,6 @@
 # Tools
 
-37 tools. You do not have to call them by name: ask in your own words, and the assistant picks.
+40 tools. You do not have to call them by name: ask in your own words, and the assistant picks.
 
 ## Your chart
 
@@ -52,7 +52,8 @@ SNIPERP places no orders. A position here is one you say you have.
 |---|---|
 | `pre_trade_check` | Cost, stop, depth, funding and events of a trade before you take it |
 | `execution_plan` | A larger trade on one exchange against a split across several |
-| `positions` | Follows the positions you tell it about, and keeps their journal |
+| `positions` | Reads the positions you told it about, live, and the journal of the closed ones |
+| `edit_positions` | Notes a position you opened, changes it, closes it or removes it |
 
 ## Your settings and alerts
 
@@ -63,10 +64,12 @@ Changes are logged in SNIPERP and can be undone.
 | `my_terminal` | Reads your settings, watchlist, alerts and notes |
 | `set_trading_profile` | Size, order type and fees used in every cost figure |
 | `watchlist` | Adds or removes a coin |
-| `coin_notes` | Keeps short notes on a coin |
+| `coin_notes` | Reads your short notes on coins |
+| `edit_coin_notes` | Adds or removes a note |
 | `set_price_alert` | Sets a price alert |
 | `manage_price_alerts` | Pauses, resumes or removes price alerts |
 | `set_flow_alerts` | Alerts on open interest, one-sided flow and liquidations |
-| `server_alerts` | Your Telegram, Discord and webhook rules. Where they are sent is never shown or changed here |
+| `server_alerts` | Reads your Telegram, Discord and webhook rules. Where they are sent is never shown |
+| `edit_server_alerts` | Changes, pauses, adds or deletes a rule. Where they are sent is set by you on the page |
 | `watch` | A watch the server keeps with the page closed, on several conditions at once |
 
